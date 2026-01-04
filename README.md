@@ -110,7 +110,7 @@ with the output file taking precedence over stdout and stderr.
 
 The JSON representation of a measurement is a JSON object containing the following fields:
 
-- `metric`: The name of the metric (a string).
+- `metric`: The name of the metric (a string). The field name `name` is also accepted for compatibility.
 - `value`: The measured value (a floating point number).
 - `unit` (optional): The value's unit (a string).
   Some units have special support by radar.
